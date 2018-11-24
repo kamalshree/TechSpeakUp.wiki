@@ -1,0 +1,174 @@
+This is the current schema of the project. It contains one or more sample element per node.
+
+{
+  "events" : [ null, {
+    "eventdate" : "15th Jan 2019",
+    "eventdetails" : "Flutter Live is all about our online audience. With viewing parties happening around the world and exclusive content during the event",
+    "eventlocation" : "San Jose California",
+    "eventname" : "Flutter Event IO"
+  }, {
+    "eventdate" : "20th Oct 2019",
+    "eventdetails" : "Events provide insight on what is happening in your app, such as user actions, system events, or errors. Analytics automatically logs some events for you",
+    "eventlocation" : "Bangalore,India",
+    "eventname" : "Firebase Event"
+  }, {
+    "eventdate" : "10th Feb 2019",
+    "eventdetails" : "Google I/O brings together developers from around the globe for 3-days of technical sessions, codelabs, interactive demos, and more.",
+    "eventlocation" : "London,UK",
+    "eventname" : "Google I/O"
+  }, {
+    "eventdate" : "12th Feb 2019",
+    "eventdetails" : "Welcome to the second Flutter Study Jam in dallas! This is an opportunity for all of us to learn Flutter together, build a community around it and explore the possibilities of this amazing technology.",
+    "eventlocation" : "dallas,Texas",
+    "eventname" : "Futter studyJam"
+  }, {
+    "eventdate" : "12th Feb 2019",
+    "eventdetails" : "We are super excited to have Lorena Mesa, GitHub Data Engineer and Director at the Python Software Foundation, speak on applying the Zen of Python towards Data Ethics and Chelsea Troy, Software Engineer/Data Scientist at Ascent Technologies, present on Leveling Up as a Data Scientist.",
+    "eventlocation" : "Chennai,India",
+    "eventname" : "Zen of Python"
+  }, {
+    "eventdate" : "2nd Feb 2019",
+    "eventdetails" : "Are you interested in becoming a developer? Do you need basic coding skills to run your business or launch a product? Or maybe you're a marketer who needs to better understand the developers you work with. Whatever the reason you want to learn to code, our 3-hour beginner JavaScript workshop is a great place to start.",
+    "eventlocation" : "Chandigarh",
+    "eventname" : "JavaScript 101 Workshop"
+  } ],
+  "followers" : {
+    "45PfRS2HQLVP1c6iaDbEzpvetBC2" : {
+      "NoCiP8gzUnTNRaKzX3BU6JUa2NG3" : {
+        "followersemail" : "Shekar@gmail.com",
+        "followersjob" : "Java Developer",
+        "followersname" : "Shekar",
+        "followerspic" : "https://lh6.googleusercontent.com/-XypoLrJHV0w/AAAAAAAAAAI/AAAAAAAAAOo/RLpVxwRUvGE/s96-c/photo.jpg"
+      },
+      "qqlSzkhPA6P53Y7cXzdF9r79qij2" : {
+        "followersemail" : "neha@gmail.com",
+        "followersjob" : "business consultant ",
+        "followersname" : "Neha sharma",
+        "followerspic" : "https://lh3.googleusercontent.com/-FApw5XgNYIQ/AAAAAAAAAAI/AAAAAAAAACI/_pjXjdxADM4/s96-c/photo.jpg"
+      }
+    },
+    "45PfRS2HQLVP1c6iaDbEzpvetBC7" : {
+      "followersemail" : "testing@tetsing.com",
+      "followersjob" : "Senior tester",
+      "followersname" : "Rahul Sharma",
+      "followerspic" : "https://lh5.googleusercontent.com/-rOL1zmRc4xg/AAAAAAAAAAI/AAAAAAAAAAA/ABtNlbB4zXoi78UC48sIwpkN0XbayFbxBA/s96-c/photo.jpg"
+    }
+  },
+  "notifications" : {
+    "NoCiP8gzUnTNRaKzX3BU6JUa2NG3" : {
+      "-LRFfsDTSzqHnVl8R1Qr" : {
+        "message" : "This is a test Message",
+        "timestamp" : "2018-11-13T21:29:21Z",
+        "user_id" : "45PfRS2HQLVP1c6iaDbEzpvetBC2"
+      },
+      "-LRJ4UfUTFgYuAliEa--" : {
+        "message" : "GDG Event is happening in Bangalore on 27th @Leela Place",
+        "timestamp" : "2018-11-15T02:50:08Z",
+        "user_id" : "45PfRS2HQLVP1c6iaDbEzpvetBC2"
+      },
+      "-LRP1CmTaUQ9Co_qnPjy" : {
+        "message" : "Thanks for the invite",
+        "timestamp" : "2018-11-16T06:33:32",
+        "user_id" : "45PfRS2HQLVP1c6iaDbEzpvetBC2"
+      }
+    }
+  },
+  "rate" : {
+    "45PfRS2HQLVP1c6iaDbEzpvetBC2" : {
+      "NoCiP8gzUnTNRaKzX3BU6JUa2NG3" : {
+        "rate" : "5.0",
+        "user_id" : "NoCiP8gzUnTNRaKzX3BU6JUa2NG3"
+      },
+      "qqlSzkhPA6P53Y7cXzdF9r79qij2" : {
+        "rate" : "4.0",
+        "user_id" : "qqlSzkhPA6P53Y7cXzdF9r79qij2"
+      }
+    },
+    "45PfRS2HQLVP1c6iaDbEzpvetBC7" : {
+      "rate" : "4.0",
+      "user_id" : "NoCiP8gzUnTNRaKzX3BU6JUa2NG3"
+    }
+  },
+  "users" : {
+    "45PfRS2HQLVP1c6iaDbEzpvetBC2" : {
+      "about" : "im a freelancer. i develop apps.",
+      "email" : "Ajay@gmail.com",
+      "event_count" : "10",
+      "event_details" : "google i/o, apple event",
+      "followers_count" : "2",
+      "image" : "https://lh6.googleusercontent.com/-XypoLrJHV0w/AAAAAAAAAAI/AAAAAAAAAOo/RLpVxwRUvGE/s96-c/photo.jpg",
+      "job" : "freelancer ",
+      "linkedin" : "android freelancer \n    ",
+      "location" : "chandigarh punjab ",
+      "messaging_token" : "cpRlv7UbnwQ:APA91bEPmPdyj-kyH_6dXBtNUWV5kITFLIPhH5VRX6-n5o1pGhx20or02GNzRp8XyZj3u2AQqKq6TOMJeTnbEwzwMIL3ObT28hCrP0sSGEwClphxxB2ZQjlArYJppjQQbZnkpuvGFeDX",
+      "name" : "Ajay Kumar",
+      "rate_count" : "0.0",
+      "twitter" : "and_freelancer",
+      "type" : "Speaker",
+      "user_latitude" : 18.969050,
+      "user_longitude" : 72.821180,
+      "website" : "androiddeveloper.com"
+    },
+    "45PfRS2HQLVP1c6iaDbEzpvetBC7" : {
+      "about" : "I'm a tester",
+      "email" : "testing@tetsing.com",
+      "image" : "https://lh5.googleusercontent.com/-rOL1zmRc4xg/AAAAAAAAAAI/AAAAAAAAAAA/ABtNlbB4zXoi78UC48sIwpkN0XbayFbxBA/s96-c/photo.jpg",
+      "job" : "Senior tester",
+      "linkedin" : "senior_test",
+      "location" : "Chandigarh,punjab",
+      "name" : "Rahul Sharma",
+      "twitter" : "test_code",
+      "type" : "Speaker",
+      "user_latitude" : 31.147129,
+      "user_longitude" : 75.341217,
+      "website" : "mytester.com"
+    },
+    "NoCiP8gzUnTNRaKzX3BU6JUa2NG3" : {
+      "about" : "Java developer ",
+      "email" : "Shekar@gmail.com",
+      "event_count" : "",
+      "event_details" : "",
+      "followers_count" : "0",
+      "image" : "https://lh6.googleusercontent.com/-XypoLrJHV0w/AAAAAAAAAAI/AAAAAAAAAOo/RLpVxwRUvGE/s96-c/photo.jpg",
+      "job" : "Java developer ",
+      "linkedin" : "code",
+      "location" : "chennai India",
+      "messaging_token" : "fvJqACl7YMI:APA91bEC0CMUAyCTDBvdeIMHGpttjJRmp5AclQqk-EvayxI-LWV3oe5Ws3ZDdXVmpMBor-uag4Rb2twMFtBrGd85f8yaR2IDFOT0sPLwwSK2wvEA-V2xacchGb-35ye3E2-lWVtpZy3y",
+      "name" : "Shekar",
+      "rate_count" : "NaN",
+      "twitter" : "shekarschool",
+      "type" : "User",
+      "user_latitude" : 28.704060,
+      "user_longitude" : 77.102493,
+      "website" : "shekarschool.com"
+    },
+    "NoCiP8gzUnTNRaKzX3BU6JUa2NG9" : {
+      "email" : "Archana@gmail.com",
+      "image" : "https://lh3.googleusercontent.com/-FApw5XgNYIQ/AAAAAAAAAAI/AAAAAAAAACI/_pjXjdxADM4/s96-c/photo.jpg",
+      "job" : "FrontEnd Developer",
+      "messaging_token" : "dOm18MtLIoQ:APA91bHwjQWs_aL8tAWO4aPu3npjLjef4REsa0DAvSCTIJRkBdZs3qxRPGfp3YpCcTpdmYWMbuJRdVJ7M90_-IGM3oijJNxg_iObMzlyBTR9jDwVUSMAbsuCWF8UW4hewNKZqtQ4NZha",
+      "name" : "Archana",
+      "type" : "User",
+      "user_id" : "NoCiP8gzUnTNRaKzX3BU6JUa2NG9",
+      "user_latitude" : 13.082680,
+      "user_longitude" : 80.270721
+    },
+    "qqlSzkhPA6P53Y7cXzdF9r79qij2" : {
+      "about" : "I am a business consultant.",
+      "email" : "neha@gmail.com",
+      "followers_count" : "0",
+      "image" : "https://lh3.googleusercontent.com/-FApw5XgNYIQ/AAAAAAAAAAI/AAAAAAAAACI/_pjXjdxADM4/s96-c/photo.jpg",
+      "job" : "business consultant ",
+      "linkedin" : "neha_sharma",
+      "location" : "Bangalore India",
+      "messaging_token" : "evpfNmztfjc:APA91bFSxaWEoOv5Lz1Zm6TDPcmYjykpal2ZXTera9iwNokyYIsUIlTfmtap8lSfZqwmEVBnQvL9h4E0w5DD3ClLV7bPxpGnWcCT5qSE7qCK9t6tUCMRqdn5snBZbb_OCp8O7CGhu62z",
+      "name" : "Neha Sharma",
+      "twitter" : "NehaSharma",
+      "type" : "User",
+      "user_latitude" : 12.971599,
+      "user_longitude" : 77.594566,
+      "website" : "nehasharmacoding.com"
+    }
+  }
+}
+
